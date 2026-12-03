@@ -5,7 +5,7 @@ import { SiteFooter } from "@/components/SiteFooter";
 
 export const metadata: Metadata = {
   title: "Legal",
-  description: "Company details for Agent1000, registered in South Africa.",
+  description: "Company details for Agent1000, a product of PixelPulse (Pty) Ltd, registered in South Africa.",
   alternates: { canonical: "/legal" },
 };
 
@@ -22,11 +22,27 @@ export default function LegalPage() {
         <div className="mx-auto w-full max-w-[640px] px-6 py-12">
           <h1 className="font-display text-head font-semibold tracking-tight text-ink">Legal</h1>
           <p className="mt-4 text-lede text-muted">
-            Agent1000 is registered in South Africa.
+            Agent1000 is a product of PixelPulse (Pty) Ltd, a private company
+            registered in South Africa.
           </p>
-          <p className="mt-3 text-body text-muted">
-            Company registration number, registered address and terms of use to
-            be added before this site goes public.
+          <dl className="mt-6 grid grid-cols-[auto_1fr] gap-x-6 gap-y-2 text-body">
+            <dt className="text-muted">Company</dt>
+            <dd className="text-ink">PixelPulse (Pty) Ltd</dd>
+            <dt className="text-muted">Registration number</dt>
+            <dd className="tabular text-ink">2024/259562/07</dd>
+            <dt className="text-muted">Registered office</dt>
+            <dd className="text-ink">
+              Stand No 533 Bopape
+              <br />
+              Makotopong
+              <br />
+              Polokwane
+              <br />
+              <span className="tabular">0723</span>
+            </dd>
+          </dl>
+          <p className="mt-6 text-body text-muted">
+            Terms of use to be added before this site goes public.
           </p>
           <p className="mt-3 text-body text-muted">
             How Agent1000 handles personal information is set out in the{" "}

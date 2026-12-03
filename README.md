@@ -138,7 +138,7 @@ look at and something to read.
 
 | Placeholder | Where | What is needed |
 |---|---|---|
-| Entity name | `src/components/SiteFooter.tsx`, `src/app/legal/page.tsx` | Both now read **Agent1000**. If the registered company name differs — an `(Pty) Ltd` suffix, or a holding entity that operates the brand — both need to match the CIPC registration **exactly** before launch. |
+| Terms of use | `src/app/legal/page.tsx` | The footer and `/legal` now name the operator, **PixelPulse (Pty) Ltd, reg. 2024/259562/07**, and `/legal` gives the registered office from the CIPC certificate. `/legal` still needs **terms of use** before launch. |
 | `NEXT_PUBLIC_FORM_ENDPOINT` | `.env.local`, read in `src/lib/demoRequest.ts` | The deployed URL of the Worker in [`worker/`](worker/README.md), which forwards to `sales@agent1000.co.za`. **Unset, the "Request a demo" form falls back to opening the visitor's mail client** — which sends from their address and does nothing on a machine with no mail client. Deploy the Worker and set this before launch. |
 | Sending domain | Resend dashboard | `agent1000.co.za` needs SPF and DKIM verified before the Worker can send as `noreply@agent1000.co.za`. Unverified, the mail lands in spam — which for a sales inbox is the same as not sending it. |
 | Reseller vetting process | Not in this repo | `/resellers` collects applications and says plainly that vetting comes before appointment. **Nothing here vets or tracks one** — the Worker stores nothing. Where an application's state lives, and who moves it along, is undecided. See [`worker/README.md`](worker/README.md). |

@@ -26,12 +26,9 @@ const COLUMNS = [
     heading: "Company",
     links: [
       { href: "/blog", label: "Blog" },
-      /* Hidden for now. The page is still built and still reachable at
-         /legal -- only the link is out. Restore this before the site is
-         public: /legal is where the registration number and registered
-         address go, and an ECTA s43 notice has to be findable from the
-         site, not just present on it. */
-      // { href: "/legal", label: "Legal" },
+      /* /legal carries the ECTA s43 details, which have to be findable from
+         the site, not just present on it. Keep this link. */
+      { href: "/legal", label: "Legal" },
     ],
   },
 ] as const;
@@ -72,7 +69,10 @@ export function SiteFooter() {
         </div>
 
         <div className="mt-10 flex flex-wrap items-center gap-x-4 gap-y-1 border-t border-rule pt-5 text-meta text-muted">
-          <span>Agent1000</span>
+          <span>
+            Agent1000 is a product of PixelPulse (Pty) Ltd, reg.{" "}
+            <span className="tabular">2024/259562/07</span>
+          </span>
           <span className="tabular">2026</span>
           <span className="ml-auto">Built in South Africa</span>
         </div>
