@@ -5,7 +5,7 @@ import { SiteFooter } from "@/components/SiteFooter";
 
 export const metadata: Metadata = {
   title: "Legal",
-  description: "Company details for Agent1000, a product of PixelPulse (Pty) Ltd, registered in South Africa.",
+  description: "Company details for Agent1000, registered in South Africa.",
   alternates: { canonical: "/legal" },
 };
 
@@ -22,12 +22,11 @@ export default function LegalPage() {
         <div className="mx-auto w-full max-w-[640px] px-6 py-12">
           <h1 className="font-display text-head font-semibold tracking-tight text-ink">Legal</h1>
           <p className="mt-4 text-lede text-muted">
-            Agent1000 is a product of PixelPulse (Pty) Ltd, a private company
-            registered in South Africa.
+            Agent1000 is a private company registered in South Africa.
           </p>
           <dl className="mt-6 grid grid-cols-[auto_1fr] gap-x-6 gap-y-2 text-body">
             <dt className="text-muted">Company</dt>
-            <dd className="text-ink">PixelPulse (Pty) Ltd</dd>
+            <dd className="text-ink">Agent1000</dd>
             <dt className="text-muted">Registration number</dt>
             <dd className="tabular text-ink">2024/259562/07</dd>
             <dt className="text-muted">Registered office</dt>

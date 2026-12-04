@@ -70,7 +70,7 @@ export function SiteFooter() {
 
         <div className="mt-10 flex flex-wrap items-center gap-x-4 gap-y-1 border-t border-rule pt-5 text-meta text-muted">
           <span>
-            Agent1000 is a product of PixelPulse (Pty) Ltd, reg.{" "}
+            Agent1000, reg.{" "}
             <span className="tabular">2024/259562/07</span>
           </span>
           <span className="tabular">2026</span>
